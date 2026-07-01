@@ -20,9 +20,8 @@ menu:
           weight: 3
 
 params:
-    description: "This website hosts Moritz-Maria von Igelfeld's research papers, books, course materials, data, curriculum vitae, and contact information."
-    author: Moritz-Maria von Igelfeld
-    # googleAnalyticsID: "G-XXXXX"
+    description: "Personal academic website of Gaetano Stefanelli."
+    author: Gaetano Stefanelli
     DateFormat: "January 2006"
     defaultTheme: light
     hideFooter: false
@@ -35,7 +34,7 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: ["books","courses","papers","data"]
+    MainSections: ["papers","courses"]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -47,7 +46,7 @@ params:
           enabled: true
           title: Gaetano Stefanelli
           subtitle: "La tua bio: chi sei, di cosa ti occupi, affiliazione, interessi di ricerca."
-          imageUrl: "foto.jpg"      # il nome esatto della foto caricata
+          imageUrl: "foto.jpg"
           imageWidth: 160
           imageHeight: 160
           buttons:
@@ -56,7 +55,7 @@ params:
             - name: Teaching
               url: courses/
 
-   socialIcons:
+    socialIcons:
         - name: CV
           url: cv.pdf
         - name: Email
@@ -64,16 +63,11 @@ params:
         - name: GitHub
           url: https://github.com/gaetanostefanelli
 
-
     assets:
         disableScrollBarStyle: true
     cover:
         hiddenInList: false
         hiddenInSingle: true
-    label:
-      text: "Moritz-Maria von Igelfeld"
-      icon: favicon.ico
-      iconHeight: 18
 
 markup:
     goldmark:
@@ -81,7 +75,7 @@ markup:
             unsafe: true
     highlight:
         guessSyntax: true
-        style: autumn 
+        style: autumn
     tableOfContents:
         endLevel: 2
         ordered: false
